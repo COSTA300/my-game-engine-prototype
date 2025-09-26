@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/block_game.dir/src/main.cpp.o -o block_game  libengine.a /usr/lib/x86_64-linux-gnu/libSDL2.so 
